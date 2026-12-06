@@ -35,4 +35,5 @@ alt: Jpwaganr
 alt: SnowCyb3r   main: j o o
 alt: Itsterrminator   main: terrminator
 alt: PhLa09
-guild: AllFathers
+guild: Allfather
+alt: Sicklyghost   main: Grimord
