@@ -40,3 +40,4 @@ alt: Sicklyghost   main: Grimord
 alt: Mercurial_Specter   main: Yna_the_mage
 guild: Autonomy
 alt: Goi   main: cryptic_vile
+alt: Daylah
